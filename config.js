@@ -3,5 +3,5 @@
    Ganti URL setelah backend CNN berhasil online.
 */
 window.KOPILENS_CONFIG = {
-  apiUrl: "https://URL-BACKEND-KAMU/predict"
+  apiUrl: "https://feast-wharf-uninjured.ngrok-free.dev/predict"
 };
