@@ -102,7 +102,7 @@ function setStep(n, label) {
 const CFG = window.KOPILENS_CONFIG || {};
 
 if (!CFG.apiUrl) {
-  console.error("URL backend CNN belum diatur di config.js");
+  console.error("https://feast-wharf-uninjured.ngrok-free.dev/predict");
 }
 
 /* ---------- upload foto ---------- */
